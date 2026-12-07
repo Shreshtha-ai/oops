@@ -31,7 +31,7 @@ class Bus:
     def move(self):
         print("Bus moves on 8 wheels")
 
-def show_movemnt(vehicle):
+def show_movemnt(vehicle): #duck_typing 
     vehicle.move()
 
 c = Car()
@@ -41,4 +41,25 @@ bu = Bus()
 show_movemnt(c)
 show_movemnt(b)
 show_movemnt(bu)
+
+
+#Polymorphism in Employee Salary Calculation
+
+class Employee:
+    def calculate_salary(self):
+        print("Salary calcualtion nor defined")
+
+class FullTimeEmployee(Employee):
+    def calcualte_salary(self):
+        print("Monthly salary is 50000")
+
+class PartTimeEmployee(Employee):
+    def calcualte_salary(self):
+        print("Monthly salary is 25000")
+
+f1 = FullTimeEmployee()
+f2 = PartTimeEmployee()
+
+f1.calcualte_salary()
+f2.calcualte_salary()
 
