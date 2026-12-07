@@ -63,3 +63,29 @@ f2 = PartTimeEmployee()
 f1.calcualte_salary()
 f2.calcualte_salary()
 
+
+#duck_typing
+
+class Printer:
+    def operate(self):
+        print("Printing a document")
+class Scanner:
+    def operate(self):
+        print("Scanning a document")
+class Projector:
+    def operate(self):
+        print("Projecting a presentation") 
+
+def start_devices(device):
+    device.operate()
+
+p = Printer()
+s = Scanner()
+pr = Projector()
+
+start_devices(p)
+start_devices(s)
+start_devices(pr) 
+#classes do not need a common parent class
+
+
