@@ -86,6 +86,6 @@ pr = Projector()
 start_devices(p)
 start_devices(s)
 start_devices(pr) 
-#classes do not need a common parent class
+#classes do not need a common parent
 
 
