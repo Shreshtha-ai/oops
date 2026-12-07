@@ -26,7 +26,8 @@ class TeamLead(Developer,Tester):
 
 
 obj = TeamLead()
-obj.show_details(name = "shreshtha",experience = 10,) #here 9 is not a keyword argument. It is pos
+obj.show_details(name = "shreshtha",experience = 10) #here 9 is not a keyword argument. It is pos
+# print(kwargs) #this is showing error here becuase after the function call the local variables are destroyed
 
 
 
