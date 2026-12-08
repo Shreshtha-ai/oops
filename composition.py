@@ -28,3 +28,5 @@ product = Product("Notebook", 4.5)
 
 print(str(product))  
 print(repr(product))  
+
+# if i dont implement anything str or repr both will print the object reprsentation if only implemet repr both str and repr will print the same thing 
